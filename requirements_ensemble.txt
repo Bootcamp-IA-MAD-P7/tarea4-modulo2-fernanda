@@ -4,7 +4,7 @@ matplotlib
 seaborn
 scikit-learn
 
-# Opcionales: activan los bloques específicos del notebook
-# xgboost
-# lightgbm
-# catboost
+xgboost
+lightgbm
+catboost
+jupyterlab
